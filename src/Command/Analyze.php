@@ -14,9 +14,9 @@ class Analyze extends CliCommandBase {
 	/**
 	 * @inheritDoc
 	 */
-	protected function configure() {
+	protected function configure(): void {
 		$this->setName( 'analyze' );
-		return parent::configure();
+		parent::configure();
 	}
 
 	/**

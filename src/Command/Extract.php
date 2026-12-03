@@ -19,9 +19,9 @@ class Extract extends CliCommandBase {
 	/**
 	 * @inheritDoc
 	 */
-	protected function configure() {
+	protected function configure(): void {
 		$this->setName( 'extract' );
-		return parent::configure();
+		parent::configure();
 	}
 
 	/**

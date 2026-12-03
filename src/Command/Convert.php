@@ -17,9 +17,9 @@ class Convert extends CliCommandBase {
 	/**
 	 * @inheritDoc
 	 */
-	protected function configure() {
+	protected function configure(): void {
 		$this->setName( 'convert' );
-		return parent::configure();
+		parent::configure();
 	}
 
 	/**
