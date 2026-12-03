@@ -10,7 +10,7 @@
 		}
 	],
 	"require": {
-		"symfony/console": "^7.2",
+		"symfony/console": "^7.2 || ^8.0",
 		"monolog/monolog": "^3.0"
 	},
 	"require-dev": {

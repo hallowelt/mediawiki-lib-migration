@@ -16,9 +16,9 @@ class Compose extends CliCommandBase {
 	/**
 	 * @inheritDoc
 	 */
-	protected function configure() {
+	protected function configure(): void {
 		$this->setName( 'compose' );
-		return parent::configure();
+		parent::configure();
 	}
 
 	/**
